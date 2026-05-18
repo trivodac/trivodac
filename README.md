@@ -1,0 +1,127 @@
+<h1 align="center">Hi 👋, I'm Tri</h1>
+<h3 align="center">Software Engineer · Data Engineer · Đà Nẵng, Vietnam 🇻🇳</h3>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/minh-tri-vo7000a2285/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:trithemoonlight3@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=trivodac&label=Profile%20views&color=0e75b6&style=flat" alt="profile views"/>
+</p>
+
+---
+
+### 👨‍💻 About me
+
+3+ years building **Python backends** and **GCP data pipelines** for cross-functional teams and Japanese tech clients. Currently a **Data Engineer** at DAC Data Technology, focused on **scalable ETL** and **cloud-native architectures**.
+
+I care about clean APIs, reliable data systems, and writing code that survives a 2 AM page. I also lean hard into **AI-augmented development** — treating LLM tooling as a force multiplier, not a crutch.
+
+---
+
+### 🛠 Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/-SQL-4479A1?logo=mysql&logoColor=white)
+
+**Cloud & Data — GCP-focused**
+
+![Google Cloud](https://img.shields.io/badge/-Google_Cloud-4285F4?logo=googlecloud&logoColor=white)
+![BigQuery](https://img.shields.io/badge/-BigQuery-669DF6?logo=googlebigquery&logoColor=white)
+![Cloud Functions](https://img.shields.io/badge/-Cloud_Functions-4285F4?logo=googlecloud&logoColor=white)
+![Cloud Storage](https://img.shields.io/badge/-Cloud_Storage-4285F4?logo=googlecloud&logoColor=white)
+![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white)
+
+**Backend & Frameworks**
+
+![Flask](https://img.shields.io/badge/-Flask-000000?logo=flask&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/-SQLAlchemy-D71F00?logo=sqlalchemy&logoColor=white)
+![pytest](https://img.shields.io/badge/-pytest-0A9EDC?logo=pytest&logoColor=white)
+![REST API](https://img.shields.io/badge/-REST_API-005571?logo=fastapi&logoColor=white)
+
+**AI-Augmented Development**
+
+![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?logo=anthropic&logoColor=white)
+![Anthropic API](https://img.shields.io/badge/-Anthropic_API-191919?logo=anthropic&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/-GitHub_Copilot-181717?logo=github&logoColor=white)
+![ChatGPT](https://img.shields.io/badge/-ChatGPT-10A37F?logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/-MCP-4A90E2?logoColor=white)
+![Prompt%20Engineering](https://img.shields.io/badge/-Prompt_Engineering-7E57C2?logoColor=white)
+
+**DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white)
+![CircleCI](https://img.shields.io/badge/-CircleCI-343434?logo=circleci&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black)
+![WSL](https://img.shields.io/badge/-WSL-4D4D4D?logo=windowsterminal&logoColor=white)
+
+---
+
+### 💼 What I do
+
+🔹 **Data Engineering** — ETL pipelines on GCP, BigQuery query/cost optimization, data quality and reliability  
+🔹 **Backend Development** — Python microservices, SQLAlchemy connector refactors, request validation, unit testing with pytest  
+🔹 **Security** — Microsoft SSO integration, secure API design  
+🔹 **Cross-team collaboration** — Direct work with Japanese clients and internal analytics teams  
+🔹 **AI-augmented engineering** — Claude Code workflows, custom sub-agents and skills, MCP servers, prompt engineering for production code review and content generation
+
+---
+
+### 🤖 AI-Augmented Development
+
+How I use AI in real work — not just chatbots, but in the engineering loop:
+
+- **Claude Code as a coding partner** — agent-based workflows, sub-agents for specialized tasks (code review, refactoring audits, content generation), and hook-driven automation in `.claude/settings.json`
+- **Custom agents & skills** — designed domain-specific sub-agents and slash-command skills for repeatable tasks (see [english-learner](https://github.com/trivodac/english-learner)'s `.claude/` directory)
+- **Prompt engineering** — structured prompts that survive context drift, output contracts, and adversarial review patterns
+- **AI for refactoring & code review** — using LLMs to enforce SOLID, surface anti-patterns, and produce architecture decision records
+- **Healthy skepticism** — verifying every AI output, treating LLM suggestions as drafts not truths, and knowing when manual is faster
+
+---
+
+### 🎓 Certifications
+
+| Cert | Year |
+|---|---|
+| 🌩 GCP Associate Cloud Engineer | 2024 |
+| 🐍 PCAP — Certified Associate in Python Programming | 2024 |
+| 🐍 PCEP — Certified Entry-Level Python Programmer | 2023 |
+| 🇯🇵 JLPT N5 | 2023 |
+| 🏃 PSM-I — Professional Scrum Master | 2022 |
+| 🗣 TOEIC — 655 | 2022 |
+
+---
+
+### 🌱 Currently
+
+- 🔨 Building **[english-learner](https://github.com/trivodac/english-learner)** — Flask webapp for English communication practice (21-day curriculum + Leitner SRS flashcards + Standup Rehearsal with voice recording). Designed in pair-programming with Claude Code; ships with custom UX/pedagogy agents.
+- 📚 Leveling up tech English for international workplace contexts
+- 🇯🇵 Working toward JLPT N4
+- 🤖 Exploring MCP server design and LLM-native developer tooling
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=trivodac&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180" alt="GitHub stats"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=trivodac&theme=tokyonight&hide_border=true" height="180" alt="GitHub streak"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trivodac&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="160" alt="Top languages"/>
+</p>
+
+---
+
+### 📫 Let's connect
+
+<p>
+  <a href="https://www.linkedin.com/in/minh-tri-vo7000a2285/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:trithemoonlight3@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-D14836?logo=gmail&logoColor=white"/></a>
+</p>
+
+<p align="center"><sub>💡 If you have an interesting data engineering problem, want to chat about GCP / BigQuery / Python microservices, or compare notes on AI-augmented workflows — drop me a line.</sub></p>
