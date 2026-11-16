@@ -113,19 +113,6 @@ How I use AI in real work — not just chatbots, but in the engineering loop:
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=trivodac&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" height="180" alt="GitHub stats"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=trivodac&theme=tokyonight&hide_border=true" height="180" alt="GitHub streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=trivodac&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="160" alt="Top languages"/>
-</p>
-
----
-
 ### 📫 Let's connect
 
 <p>
