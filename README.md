@@ -77,6 +77,21 @@ I care about clean APIs, reliable data systems, and writing code that survives a
 🔹 **Cross-team collaboration** — Direct work with Japanese clients and internal analytics teams  
 🔹 **AI-augmented engineering** — Claude Code workflows, custom sub-agents and skills, MCP servers, prompt engineering for production code review and content generation
 
+📊 **Last 12 months:** 1,000+ merged PRs · 2,700+ commits · 15 production repositories
+
+---
+
+### 🚀 Selected work
+
+Client work, so names stay anonymous and the code is private.
+
+- **AI-driven ad-operations platform** — multi-step AI agents that automate monthly media operations, with background runs on Cloud Run + Cloud Tasks.
+- **Grounded customer-journey reports** — BigQuery → Gemini → PPTX. Every AI claim is checked against the data, and the deck stays a draft until the warnings are gone.
+- **One-click market briefing deck** — Gemini with Google Search grounding drafts a short deck that users edit and export to PPTX.
+- **AI budget re-allocation** — Gemini proposes ad-budget shifts against KPI targets, with a before/after review.
+- **TV-commercial log matching** — a Gemini batch ETL on Cloud Run Jobs, covered by 120+ unit tests.
+- **Company-wide AI agent library** — shared agents, skills and project knowledge for Claude Code, Copilot and Codex, plus MCP servers for Box and Backlog.
+
 ---
 
 ### 🤖 AI-Augmented Development
@@ -84,7 +99,7 @@ I care about clean APIs, reliable data systems, and writing code that survives a
 How I use AI in real work — not just chatbots, but in the engineering loop:
 
 - **Claude Code as a coding partner** — agent-based workflows, sub-agents for specialized tasks (code review, refactoring audits, content generation), and hook-driven automation in `.claude/settings.json`
-- **Custom agents & skills** — designed domain-specific sub-agents and slash-command skills for repeatable tasks (see [english-learner](https://github.com/trivodac/english-learner)'s `.claude/` directory)
+- **Custom agents & skills** — designed domain-specific sub-agents and slash-command skills for repeatable tasks (for client projects and my own side projects)
 - **Prompt engineering** — structured prompts that survive context drift, output contracts, and adversarial review patterns
 - **AI for refactoring & code review** — using LLMs to enforce SOLID, surface anti-patterns, and produce architecture decision records
 - **Healthy skepticism** — verifying every AI output, treating LLM suggestions as drafts not truths, and knowing when manual is faster
@@ -106,10 +121,10 @@ How I use AI in real work — not just chatbots, but in the engineering loop:
 
 ### 🌱 Currently
 
-- 🔨 Building **[english-learner](https://github.com/trivodac/english-learner)** — Flask webapp for English communication practice (21-day curriculum + Leitner SRS flashcards + Standup Rehearsal with voice recording). Designed in pair-programming with Claude Code; ships with custom UX/pedagogy agents.
+- 🔨 Building **english-learner** *(private side project)* — a Flask web app for practising English at work: a 21-day curriculum, spaced-repetition flashcards and stand-up rehearsal with voice recording, built in pair-programming with Claude Code.
 - 📚 Leveling up tech English for international workplace contexts
 - 🇯🇵 Working toward JLPT N4
-- 🤖 Exploring MCP server design and LLM-native developer tooling
+- 🤖 Building agent skills for the team: UI review with Playwright, demo-video recording, repo scaffolding
 
 ---
 
